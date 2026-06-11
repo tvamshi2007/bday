@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* PAGE 1 */
+
+.page1 {
+  background: linear-gradient(135deg, #ff6ec7, #7873f5);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 80%;
+}
+
+.page1 h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.quote {
+  margin: 20px;
+  font-size: 1.3rem;
+}
+
+button {
+  margin-top: 30px;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+/* PAGE 2 */
+
+.page2 {
+  background: #fff5f8;
+  padding: 50px;
+}
+
+.page2 h1 {
+  color: #ff4d88;
+  margin-bottom: 20px;
+}
+
+.quotes p {
+  margin: 10px;
+  font-size: 1.2rem;
+}
+
+.gallery {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+}
+
+.wish-box {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* PAGE 3 */
+
+.page3 {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #ffd1ff);
+
+  color: white;
+  padding-top: 50px;
+}
+
+.title {
+  font-size: 4rem;
+}
+
+.birthday-girl {
+  width: 350px;
+  height: 350px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 10px solid white;
+
+  margin-top: 30px;
+
+  animation: float 4s infinite;
+
+  box-shadow:
+    0 0 30px white,
+    0 0 60px pink,
+    0 0 100px hotpink;
+}
+
+.message {
+  width: 80%;
+  max-width: 800px;
+  margin: 40px auto;
+  font-size: 1.4rem;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVE - ANDROID MOBILE */
+@media (max-width: 768px) {
+  .page1 {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page1 h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .quote {
+    margin: 15px;
+    font-size: 1rem;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+
+  /* PAGE 2 MOBILE */
+  .page2 {
+    background: #fff5f8;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page2 h1 {
+    color: #ff4d88;
+    margin-bottom: 15px;
+    font-size: 2rem;
+  }
+
+  .quotes {
+    width: 100%;
+  }
+
+  .quotes p {
+    margin: 10px 0;
+    font-size: 1rem;
+  }
+
+  .gallery {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .gallery img {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 15px;
+    transition: 0.4s;
+  }
+
+  .wish-box {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+  }
+
+  /* PAGE 3 MOBILE */
+  .page3 {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .birthday-girl {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 8px solid white;
+    margin-top: 20px;
+  }
+
+  .message {
+    width: 100%;
+    max-width: 100%;
+    margin: 30px 20px;
+    font-size: 1.1rem;
+  }
+}
+
+/* EXTRA SMALL DEVICES (max-width: 480px) */
+@media (max-width: 480px) {
+  .page1 h1 {
+    font-size: 2rem;
+  }
+
+  .quote {
+    font-size: 0.9rem;
+  }
+
+  .page2 h1 {
+    font-size: 1.7rem;
+  }
+
+  .quotes p {
+    font-size: 0.95rem;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.7rem;
+  }
+
+  .birthday-girl {
+    width: 200px;
+    height: 200px;
+    border: 6px solid white;
+  }
+
+  .message {
+    font-size: 1rem;
+    margin: 20px 15px;
+  }
+}
